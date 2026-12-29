@@ -1,0 +1,9 @@
+3D credits
+Car: Car Concept, (c) Darmstadt Graphics Group / Eric Chadwick, CC BY 4.0, simplified and repainted
+People: Microsoft Rocketbox Avatar Library, MIT
+Trees: EZ-Tree by Daniel Greenheck, MIT
+Tree bark photo: Babylon.js Assets, CC BY 4.0, cropped
+Asphalt photo: Asphalt 02, Poly Haven, CC0, edited
+Grass and water textures: three.js examples, MIT
+Rendering: three.js, MIT. Fonts: Jost, SIL Open Font License
+Artist's impression. Site plan, floor plans and elevations by Architect Lalit Kasliwal.
